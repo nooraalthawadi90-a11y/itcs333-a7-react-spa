@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 export default function AddItemForm( {onAdd} ){
     const [name, setName] = useState('');
     const [price, setPrice] = useState('');
-    const [validationError, setValidationError] = usestate('');
+    const [validationError, setValidationError] = useState('');
     const [submitting, setSubmitting] = useState(false);
 
     async function handleSubmit(e){
