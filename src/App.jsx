@@ -32,9 +32,10 @@ export default function App() {
     }
   }
 
-  useEffects(() => {
-    fetchItems();
-  }, []);
+  useEffect(() => {
+  fetchItems();
+}, []);
+
 
   async function handleAddItem(newItem){
     setError('');
