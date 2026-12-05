@@ -2,10 +2,10 @@
 // Build your app here (or split into components in src/components/).
 // The API base is /api/items (mocked in tests and in dev via src/mocks).
 
-import React, {useEffects, useState} from 'react';
-import ItemList from './components/Itemlist';
-import itemDetail from './components/itemDetail';
-import AddItemForm from './components/AddItemForm';
+import React, { useEffect, useState } from 'react';
+import ItemList from './components/Itemlist.jsx';
+import ItemDetail from './components/itemDetail.jsx';
+import AddItemForm from './components/AddItemForm.jsx';
 
 export default function App() {
   const [items, setItems] = useState([]);
